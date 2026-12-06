@@ -63,7 +63,7 @@ Supports a Vulkan 1.1 backend.
 ## Getting the source
 
 ```sh
-git clone https://github.com/qingcaimaomao/LLM-SMDX.git
+git clone https://github.com/token-admin/SMDX.git
 cd LLM-SMDX
 ```
 

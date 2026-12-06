@@ -63,7 +63,7 @@ LLM-SMDX 是一个偏工程向的本地推理运行时
 ## 获取源码
 
 ```sh
-git clone https://github.com/qingcaimaomao/LLM-SMDX.git
+git clone https://github.com/token-admin/SMDX.git
 cd LLM-SMDX
 ```
 

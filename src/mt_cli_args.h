@@ -1,0 +1,50 @@
+#ifndef MT_CLI_ARGS_H
+#define MT_CLI_ARGS_H
+
+#define MT_VERSION "11.87"
+
+typedef struct {
+    const char *model_path;
+    const char *system_prompt;
+    int   gpu_layers;
+    int   threads;
+    int   ctx;
+    int   active_cores;
+    float temp;
+    int   top_k;
+    float top_p;
+    int   n_predict;
+    float repeat_penalty;
+    int   repeat_last_n;
+    int   think;
+    int   help;
+    int   version;
+    int   verbose;
+    int   force_f32;
+    int   no_chatml;
+    int   no_system;
+    int   prefill_batch;
+    int   no_mmap;
+    int   dev;
+    unsigned seed;
+    int   kv_type;
+    int   npu_layers;
+    int   mem_guard_mb;
+    int   rr_bits;
+    int   rq_x8;
+    int   rr_ffn;
+    int   q4l;
+    int   cand;
+    int   cand_refresh;
+    int   http;
+    int   no_error;
+    int   no_loop;
+    int   http_port;
+    const char *http_key;
+} mt_cli_args;
+
+void mt_args_default(mt_cli_args *a);
+int  mt_args_parse(int argc, char **argv, mt_cli_args *a);
+void mt_args_help(void);
+
+#endif
